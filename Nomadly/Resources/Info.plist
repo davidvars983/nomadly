@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Required for CoreLocation -->
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Nomadly shows your location on the group ride map so your crew can see each other in real time.</string>
+
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>Nomadly needs background location so the group map stays live while your phone is in your pocket.</string>
+
+    <!-- Required for background location updates during an active ride -->
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>location</string>
+    </array>
+</dict>
+</plist>
